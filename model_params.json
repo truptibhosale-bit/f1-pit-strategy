@@ -1,0 +1,188 @@
+{
+  "pit_loss_default": 23.418000000000006,
+  "wear": {
+    "SOFT": 0.08144301772275098,
+    "MEDIUM": 0.045009635219459554,
+    "HARD": 0.04808319493432833
+  },
+  "offset": {
+    "SOFT": -0.17901393250535236,
+    "MEDIUM": 0.0,
+    "HARD": -0.0286679980304001
+  },
+  "max_stint_seen": {
+    "HARD": 79,
+    "MEDIUM": 78,
+    "SOFT": 31
+  },
+  "races": {
+    "Sakhir": {
+      "session_key": 9472,
+      "laps": 57,
+      "base": 98.19828473927456,
+      "slope": -0.0593210368224657,
+      "pit_loss": 25.232999999999976,
+      "pit_stops_measured": 43
+    },
+    "Jeddah": {
+      "session_key": 9480,
+      "laps": 50,
+      "base": 96.08630541292807,
+      "slope": -0.09998865054617312,
+      "pit_loss": 20.22399999999999,
+      "pit_stops_measured": 5
+    },
+    "Melbourne": {
+      "session_key": 9488,
+      "laps": 58,
+      "base": 83.47183512578094,
+      "slope": -0.052738840789167796,
+      "pit_loss": 15.596000000000004,
+      "pit_stops_measured": 33
+    },
+    "Suzuka": {
+      "session_key": 9496,
+      "laps": 53,
+      "base": 99.21446004045282,
+      "slope": -0.07891050647680231,
+      "pit_loss": 24.631500000000003,
+      "pit_stops_measured": 54
+    },
+    "Shanghai": {
+      "session_key": 9673,
+      "laps": 56,
+      "base": 102.79151615075398,
+      "slope": -0.0619369708553581,
+      "pit_loss": 24.687499999999986,
+      "pit_stops_measured": 22
+    },
+    "Miami": {
+      "session_key": 9507,
+      "laps": 58,
+      "base": 94.1950675836157,
+      "slope": -0.06350580386460436,
+      "pit_loss": 21.21599999999998,
+      "pit_stops_measured": 11
+    },
+    "Imola": {
+      "session_key": 9515,
+      "laps": 63,
+      "base": 82.16978802421637,
+      "slope": -0.030981166687608308,
+      "pit_loss": 27.988,
+      "pit_stops_measured": 27
+    },
+    "Monaco": {
+      "session_key": 9523,
+      "laps": 78,
+      "base": 81.39847470794396,
+      "slope": -0.09291759728030513,
+      "pit_loss": 18.12700000000001,
+      "pit_stops_measured": 7
+    },
+    "Barcelona": {
+      "session_key": 9539,
+      "laps": 66,
+      "base": 81.71617981854729,
+      "slope": -0.05123735038288757,
+      "pit_loss": 22.924499999999995,
+      "pit_stops_measured": 42
+    },
+    "Spielberg": {
+      "session_key": 9550,
+      "laps": 72,
+      "base": 71.35382238480578,
+      "slope": -0.02316095072309654,
+      "pit_loss": 21.272999999999996,
+      "pit_stops_measured": 45
+    },
+    "Budapest": {
+      "session_key": 9566,
+      "laps": 70,
+      "base": 85.17624619616595,
+      "slope": -0.040173848686269054,
+      "pit_loss": 20.573499999999996,
+      "pit_stops_measured": 40
+    },
+    "Spa-Francorchamps": {
+      "session_key": 9574,
+      "laps": 44,
+      "base": 110.91104931293926,
+      "slope": -0.09458967607907454,
+      "pit_loss": 19.89200000000001,
+      "pit_stops_measured": 34
+    },
+    "Zandvoort": {
+      "session_key": 9582,
+      "laps": 72,
+      "base": 77.12934142820112,
+      "slope": -0.045924771230621886,
+      "pit_loss": 24.04050000000001,
+      "pit_stops_measured": 26
+    },
+    "Monza": {
+      "session_key": 9590,
+      "laps": 53,
+      "base": 85.99875417741828,
+      "slope": -0.0625269799033994,
+      "pit_loss": 26.864499999999992,
+      "pit_stops_measured": 30
+    },
+    "Baku": {
+      "session_key": 9598,
+      "laps": 51,
+      "base": 110.32634119677144,
+      "slope": -0.08187864119372534,
+      "pit_loss": 24.003000000000014,
+      "pit_stops_measured": 21
+    },
+    "Marina Bay": {
+      "session_key": 9606,
+      "laps": 62,
+      "base": 99.22469188538022,
+      "slope": -0.043031206826725565,
+      "pit_loss": 30.290999999999997,
+      "pit_stops_measured": 23
+    },
+    "Austin": {
+      "session_key": 9617,
+      "laps": 56,
+      "base": 101.65624874676516,
+      "slope": -0.06966972544339356,
+      "pit_loss": 22.011500000000012,
+      "pit_stops_measured": 22
+    },
+    "Mexico City": {
+      "session_key": 9625,
+      "laps": 71,
+      "base": 83.15283698267471,
+      "slope": -0.04814789598356484,
+      "pit_loss": 24.221000000000004,
+      "pit_stops_measured": 21
+    },
+    "Las Vegas": {
+      "session_key": 9644,
+      "laps": 50,
+      "base": 99.90437185179927,
+      "slope": -0.07454794306748624,
+      "pit_loss": 23.298000000000002,
+      "pit_stops_measured": 39
+    },
+    "Lusail": {
+      "session_key": 9655,
+      "laps": 57,
+      "base": 87.33194448279465,
+      "slope": -0.06624970790296203,
+      "pit_loss": 29.305999999999997,
+      "pit_stops_measured": 8
+    },
+    "Yas Island": {
+      "session_key": 9662,
+      "laps": 58,
+      "base": 90.35428600390223,
+      "slope": -0.04943532987081056,
+      "pit_loss": 24.82499999999999,
+      "pit_stops_measured": 26
+    }
+  }
+}
